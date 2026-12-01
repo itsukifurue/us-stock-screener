@@ -1,0 +1,54 @@
+{
+  "run_date": "2026-12-01",
+  "top": [
+    {
+      "symbol": "SMMT",
+      "company_name": "Summit Therapeutics Inc.",
+      "current_price": NaN,
+      "entry_price": NaN,
+      "stop_loss": NaN,
+      "take_profit_1": NaN,
+      "take_profit_2": NaN,
+      "expected_return_pct": NaN,
+      "win_rate": 37,
+      "expected_value": NaN,
+      "ai_comment": "出来高急増は注目材料だが、具体的なニュースや決算情報が無く判断材料が乏しい。テクニカル指標も欠損が多いため、現時点でのエントリーは情報不足によるリスクが高いと考えられる。",
+      "news_summary": "特筆すべきニュースなし",
+      "risk_factors": "決算・ニュース・テクニカル指標の多くが欠損しており判断材料が乏しい点が最大のリスク。",
+      "total_score": 37
+    },
+    {
+      "symbol": "NLY",
+      "company_name": "Annaly Capital Management, Inc.",
+      "current_price": NaN,
+      "entry_price": NaN,
+      "stop_loss": NaN,
+      "take_profit_1": NaN,
+      "take_profit_2": NaN,
+      "expected_return_pct": NaN,
+      "win_rate": 36,
+      "expected_value": NaN,
+      "ai_comment": "NLYは金利敏感なモーゲージREITであり、現状ニュースや決算情報、テクニカル指標が乏しいため明確な上昇シナリオを描きにくい。出来高急増は注目材料だが、根拠不明なため慎重な姿勢が妥当である。",
+      "news_summary": "特筆すべきニュースなし",
+      "risk_factors": "金利上昇・信用スプレッド拡大・データ欠損による判断不能リスクが存在する。",
+      "total_score": 36
+    },
+    {
+      "symbol": "WY",
+      "company_name": "Weyerhaeuser Company",
+      "current_price": NaN,
+      "entry_price": NaN,
+      "stop_loss": NaN,
+      "take_profit_1": NaN,
+      "take_profit_2": NaN,
+      "expected_return_pct": NaN,
+      "win_rate": 36,
+      "expected_value": NaN,
+      "ai_comment": "現時点でWYには株価を押し上げる明確な材料が見当たらず、+15%の達成は難しいと考えられる。出来高急増のみが注目点だが、その背景が不明なため慎重な姿勢が望ましい。",
+      "news_summary": "特筆すべきニュースなし",
+      "risk_factors": "決算・ニュース材料の欠如、金利や住宅市場動向への感応度、出来高急増の背景不明によるボラティリティ拡大リスク。",
+      "total_score": 36
+    }
+  ],
+  "disclaimer": "※ 勝率・期待値は現時点ではバックテストエンジン未実装のため、総合スコアから導いた暫定値です。投資判断は自己責任で行ってください。本レポートは投資助言ではありません。"
+}
