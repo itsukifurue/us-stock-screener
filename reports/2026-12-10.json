@@ -1,0 +1,54 @@
+{
+  "run_date": "2026-12-10",
+  "top": [
+    {
+      "symbol": "AVAV",
+      "company_name": "AeroVironment, Inc.",
+      "current_price": 140.0500030517578,
+      "entry_price": 140.0500030517578,
+      "stop_loss": 126.33,
+      "take_profit_1": 149.2,
+      "take_profit_2": 161.06,
+      "expected_return_pct": 15.0,
+      "win_rate": 76,
+      "expected_value": 12.67,
+      "ai_comment": "テクニカル的には強い上昇トレンドにあるが、RSIの過熱感から短期調整のリスクも抱えている。ニュースや決算情報が乏しいため、ファンダメンタルズ面での裏付けが不足している点に注意が必要である。",
+      "news_summary": "特筆すべきニュースなし",
+      "risk_factors": "RSIの過熱感と急激な出来高増加による反動安リスクが主な懸念材料である。",
+      "total_score": 76
+    },
+    {
+      "symbol": "CHWY",
+      "company_name": "Chewy, Inc.",
+      "current_price": 26.3799991607666,
+      "entry_price": 26.3799991607666,
+      "stop_loss": 24.56,
+      "take_profit_1": 27.59,
+      "take_profit_2": 30.34,
+      "expected_return_pct": 15.0,
+      "win_rate": 75,
+      "expected_value": 2.51,
+      "ai_comment": "出来高急増と20日高値更新は強気材料ですが、RSIの過熱感が強く短期的な調整リスクも高い状況です。ニュースや決算情報が乏しいため、材料面での裏付けが不足しており慎重な判断が求められます。",
+      "news_summary": "特筆すべきニュースなし",
+      "risk_factors": "RSI過熱、急騰後の反落、材料不明の出来高急増によるボラティリティ拡大がリスク。",
+      "total_score": 75
+    },
+    {
+      "symbol": "MBX",
+      "company_name": "MBX Biosciences, Inc. Common Stock",
+      "current_price": 80.37999725341797,
+      "entry_price": 80.37999725341797,
+      "stop_loss": 70.65,
+      "take_profit_1": 86.87,
+      "take_profit_2": 92.44,
+      "expected_return_pct": 15.0,
+      "win_rate": 75,
+      "expected_value": 6.61,
+      "ai_comment": "出来高急増と20日高値更新は強気材料だが、RSIの過熱感と材料不明な急騰は持続性に疑問が残る。新規材料待ちの状態であり、現時点での追随買いはリスクが高い。",
+      "news_summary": "特筆すべきニュースなし",
+      "risk_factors": "臨床段階企業特有のパイプラインリスクに加え、過熱したテクニカル指標による反落リスクが存在する。",
+      "total_score": 75
+    }
+  ],
+  "disclaimer": "※ 勝率・期待値は現時点ではバックテストエンジン未実装のため、総合スコアから導いた暫定値です。投資判断は自己責任で行ってください。本レポートは投資助言ではありません。"
+}
