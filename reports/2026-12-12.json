@@ -1,0 +1,54 @@
+{
+  "run_date": "2026-12-12",
+  "top": [
+    {
+      "symbol": "SPCX",
+      "company_name": "Space Exploration Technologies Corp.",
+      "current_price": 144.75999450683594,
+      "entry_price": 144.75999450683594,
+      "stop_loss": 132.71,
+      "take_profit_1": 152.79,
+      "take_profit_2": 166.47,
+      "expected_return_pct": 15.0,
+      "win_rate": 86,
+      "expected_value": 16.99,
+      "ai_comment": "テクニカル指標は好転しており短期的な上昇継続の可能性はありますが、ファンダメンタルズ面での裏付けが乏しく、+15%の大幅上昇には追加の材料が必要です。出来高増加は注目点ですが、過熱感や反落リスクにも注意が必要です。",
+      "news_summary": "特筆すべきニュースなし",
+      "risk_factors": "決算・ニュース材料の欠如による上昇の持続性への不透明感、52週高値からの大幅乖離による戻り待ちの売り圧力。",
+      "total_score": 86
+    },
+    {
+      "symbol": "FISN",
+      "company_name": "Deep Fission, Inc.",
+      "current_price": 5.099999904632568,
+      "entry_price": 5.099999904632568,
+      "stop_loss": 4.07,
+      "take_profit_1": 5.79,
+      "take_profit_2": 5.86,
+      "expected_return_pct": 15.0,
+      "win_rate": 86,
+      "expected_value": 0.51,
+      "ai_comment": "テクニカル的には短期急騰による強いモメンタムが見られるが、ニュースや決算などのファンダメンタルズ材料が乏しく、値動きの根拠が不透明である。過熱感とボラティリティの高さから、短期トレードはリスク管理を徹底する必要がある。",
+      "news_summary": "特筆すべきニュースなし",
+      "risk_factors": "材料不足の中での出来高急増は投機的な動きの可能性があり、RSI過熱・長期下降トレンド・小型株特有の流動性リスクに注意が必要。",
+      "total_score": 86
+    },
+    {
+      "symbol": "AVGO",
+      "company_name": "Broadcom Inc.",
+      "current_price": 350.79998779296875,
+      "entry_price": 350.79998779296875,
+      "stop_loss": 323.38,
+      "take_profit_1": 369.08,
+      "take_profit_2": 403.42,
+      "expected_return_pct": 15.0,
+      "win_rate": 51,
+      "expected_value": 13.4,
+      "ai_comment": "テクニカルには短期上昇トレンドが継続しており出来高増加も好材料だが、ファンダメンタルズ情報が不足しており判断材料に乏しい。過熱感も見られるため、2週間での大幅上昇には慎重な姿勢が必要と考える。",
+      "news_summary": "特筆すべきニュースなし",
+      "risk_factors": "ニュース・決算情報の不足による材料難、RSI高水準による過熱感、52週高値からの大幅な乖離による戻り売り圧力。",
+      "total_score": 51
+    }
+  ],
+  "disclaimer": "※ 勝率・期待値は現時点ではバックテストエンジン未実装のため、総合スコアから導いた暫定値です。投資判断は自己責任で行ってください。本レポートは投資助言ではありません。"
+}
