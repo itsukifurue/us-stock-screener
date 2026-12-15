@@ -1,0 +1,54 @@
+{
+  "run_date": "2026-12-15",
+  "top": [
+    {
+      "symbol": "BRVE",
+      "company_name": "Braveheart Bio, Inc.",
+      "current_price": 34.2599983215332,
+      "entry_price": 34.2599983215332,
+      "stop_loss": 30.58,
+      "take_profit_1": 36.71,
+      "take_profit_2": 39.4,
+      "expected_return_pct": 15.0,
+      "win_rate": 76,
+      "expected_value": 3.02,
+      "ai_comment": "テクニカル的には強い上昇トレンドと出来高増加が見られるが、RSIの過熱感が非常に強く、短期的な反落リスクを孕む。ニュースや財務データが乏しく、ファンダメンタルズ面での裏付けが不足している点も不安要素である。",
+      "news_summary": "特筆すべきニュースなし。",
+      "risk_factors": "RSI過熱、材料不透明、バイオテック特有の決算・治験リスク、時価総額に対する流動性リスク。",
+      "total_score": 76
+    },
+    {
+      "symbol": "DMRA",
+      "company_name": "Damora Therapeutics, Inc.",
+      "current_price": 31.979999542236328,
+      "entry_price": 31.979999542236328,
+      "stop_loss": 28.86,
+      "take_profit_1": 34.06,
+      "take_profit_2": 36.78,
+      "expected_return_pct": 15.0,
+      "win_rate": 75,
+      "expected_value": 2.82,
+      "ai_comment": "テクニカル的には強いモメンタムが見られるが、ニュースや決算情報が無く上昇の裏付けが不明瞭である。過熱感も高いため、短期的な押し目や反落に注意が必要。",
+      "news_summary": "特筆すべきニュースなし",
+      "risk_factors": "RSI過熱、材料不透明、バイオテック特有の株価急変動リスク。",
+      "total_score": 75
+    },
+    {
+      "symbol": "TMCI",
+      "company_name": "Treace Medical Concepts, Inc.",
+      "current_price": 5.46999979019165,
+      "entry_price": 5.46999979019165,
+      "stop_loss": 4.8,
+      "take_profit_1": 5.92,
+      "take_profit_2": 6.29,
+      "expected_return_pct": 15.0,
+      "win_rate": 67,
+      "expected_value": 0.33,
+      "ai_comment": "テクニカル的には強い上昇トレンドにあるが、ファンダメンタルズの裏付けが無く過熱感も強いため、持続的な上昇には不確実性が残る。短期的な利益確定売りによる調整リスクを考慮すべき局面。",
+      "news_summary": "特筆すべきニュースなし",
+      "risk_factors": "RSI過熱、材料難による反落、52週高値接近での利益確定売りの可能性。",
+      "total_score": 67
+    }
+  ],
+  "disclaimer": "※ 勝率・期待値は現時点ではバックテストエンジン未実装のため、総合スコアから導いた暫定値です。投資判断は自己責任で行ってください。本レポートは投資助言ではありません。"
+}
