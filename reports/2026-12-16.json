@@ -1,0 +1,54 @@
+{
+  "run_date": "2026-12-16",
+  "top": [
+    {
+      "symbol": "PFE",
+      "company_name": "Pfizer Inc.",
+      "current_price": NaN,
+      "entry_price": NaN,
+      "stop_loss": NaN,
+      "take_profit_1": NaN,
+      "take_profit_2": NaN,
+      "expected_return_pct": NaN,
+      "win_rate": 38,
+      "expected_value": NaN,
+      "ai_comment": "PFEは大型安定株であり短期急騰型の銘柄特性を持たないため、2週間で+15%を狙うトレードには不向きと判断する。テクニカルデータの欠落もあり、現時点でのエントリー根拠は薄い。追加の好材料ニュースや決算の上振れが確認されるまでは様子見が妥当と考える。",
+      "news_summary": "特筆すべきニュースなし",
+      "risk_factors": "データ欠損によるテクニカル分析の不確実性、業績の伸び悩み、大型株特有の値動きの鈍重さが挙げられる。",
+      "total_score": 38
+    },
+    {
+      "symbol": "ORCL",
+      "company_name": "Oracle Corporation",
+      "current_price": NaN,
+      "entry_price": NaN,
+      "stop_loss": NaN,
+      "take_profit_1": NaN,
+      "take_profit_2": NaN,
+      "expected_return_pct": NaN,
+      "win_rate": 38,
+      "expected_value": NaN,
+      "ai_comment": "Oracleはエンタープライズソフトウェア・クラウド事業で安定した地位を持つが、今回提供された情報だけでは短期的な大幅上昇を裏付ける根拠が乏しい。出来高増加は注目されるものの、具体的なニュースや決算情報が無いため、慎重な姿勢が妥当と考えられる。",
+      "news_summary": "特筆すべきニュースなし",
+      "risk_factors": "決算・財務データおよびテクニカル指標の欠落により判断材料が乏しく、予期せぬ外部要因による変動リスクがある。",
+      "total_score": 38
+    },
+    {
+      "symbol": "ABSI",
+      "company_name": "Absci Corporation",
+      "current_price": NaN,
+      "entry_price": NaN,
+      "stop_loss": NaN,
+      "take_profit_1": NaN,
+      "take_profit_2": NaN,
+      "expected_return_pct": NaN,
+      "win_rate": 37,
+      "expected_value": NaN,
+      "ai_comment": "出来高急増という異常なシグナルはあるものの、材料や財務情報が一切確認できず、投資判断の根拠に乏しい銘柄です。バイオテック特有のボラティリティにより急騰の可能性はゼロではありませんが、同時に急落リスクも高く、慎重な姿勢が望まれます。",
+      "news_summary": "特筆すべきニュースなし",
+      "risk_factors": "ニュース・決算情報の欠如、テクニカルデータの不完全性(終値nan)、出来高急増の背景不明による不確実性が主なリスク。",
+      "total_score": 37
+    }
+  ],
+  "disclaimer": "※ 勝率・期待値は現時点ではバックテストエンジン未実装のため、総合スコアから導いた暫定値です。投資判断は自己責任で行ってください。本レポートは投資助言ではありません。"
+}
