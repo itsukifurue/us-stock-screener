@@ -1,0 +1,54 @@
+{
+  "run_date": "2026-12-17",
+  "top": [
+    {
+      "symbol": "WOLF",
+      "company_name": "Wolfspeed Inc.",
+      "current_price": 29.526500701904297,
+      "entry_price": 29.526500701904297,
+      "stop_loss": 26.19,
+      "take_profit_1": 31.75,
+      "take_profit_2": 33.96,
+      "expected_return_pct": 15.0,
+      "win_rate": 75,
+      "expected_value": 2.49,
+      "ai_comment": "テクニカル的には短期急騰による強い上昇モメンタムが見られるが、RSIの過熱感と長期的な弱気トレンドを踏まえると、持続的な上昇には追加材料が必要。ニュースや決算情報が乏しいため、ファンダメンタルズでの裏付けが取れず、投機的な値動きに依存した展開になりやすい。",
+      "news_summary": "特筆すべきニュースなし",
+      "risk_factors": "RSI過熱、長期トレンド弱含み、材料不透明による反落リスク。",
+      "total_score": 75
+    },
+    {
+      "symbol": "MRNA",
+      "company_name": "Moderna, Inc.",
+      "current_price": 267.4731140136719,
+      "entry_price": 267.4731140136719,
+      "stop_loss": 238.0,
+      "take_profit_1": 287.12,
+      "take_profit_2": 307.59,
+      "expected_return_pct": 15.0,
+      "win_rate": 74,
+      "expected_value": 22.03,
+      "ai_comment": "Modernaは強いテクニカルモメンタムを示しており、52週高値更新も視野に入る状況です。ただし材料面の裏付けが乏しいため、出来高急増の背景を注視しつつ短期的なポジション管理が重要です。",
+      "news_summary": "特筆すべきニュースなし",
+      "risk_factors": "バイオテック特有の材料不足によるボラティリティ急変動リスク、ATR高水準による急落リスク、ニュース・決算情報の欠如による不確実性。",
+      "total_score": 74
+    },
+    {
+      "symbol": "KYTX",
+      "company_name": "Kyverna Therapeutics, Inc.",
+      "current_price": 6.1020002365112305,
+      "entry_price": 6.1020002365112305,
+      "stop_loss": 5.49,
+      "take_profit_1": 6.51,
+      "take_profit_2": 7.02,
+      "expected_return_pct": 15.0,
+      "win_rate": 66,
+      "expected_value": 0.4,
+      "ai_comment": "テクニカル指標は強気を示しており短期的な続伸余地はありますが、ニュースや決算の裏付けがなく材料面での不確実性が高い銘柄です。モメンタム重視のトレードとしては妙味がありますが、過熱感からの急落リスクにも注意が必要です。",
+      "news_summary": "特筆すべきニュースなし",
+      "risk_factors": "臨床段階企業特有の材料不足・ボラティリティの高さ・RSI過熱による調整リスクが主な懸念材料です。",
+      "total_score": 66
+    }
+  ],
+  "disclaimer": "※ 勝率・期待値は現時点ではバックテストエンジン未実装のため、総合スコアから導いた暫定値です。投資判断は自己責任で行ってください。本レポートは投資助言ではありません。"
+}
